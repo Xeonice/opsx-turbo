@@ -2,6 +2,11 @@
 
 [English](README.md) · **中文** · [日本語](README.ja.md)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![OpenSpec](https://img.shields.io/badge/OpenSpec-spec--driven-blue)](https://github.com/Fission-AI/OpenSpec)
+[![Claude Code Workflows](https://img.shields.io/badge/Claude%20Code-Workflows-8A2BE2)](https://code.claude.com)
+[![Claude Opus](https://img.shields.io/badge/Claude%20Opus-4.7%20%2F%204.8%2B-orange.svg)](https://www.anthropic.com)
+
 多智能体（multi-agent）**并行且经过验证**的 OpenSpec 工作流——一个即插即用的增强方案，借助 Claude Code Workflows 为标准的 `spec-driven` 流程注入强劲动力，**无需 fork 任何 OpenSpec skill**。
 
 > **这是什么：** 一项专门为 **Claude Code 的 Workflow** 能力（动态多智能体编排引擎）打造的定制方案。它假设你在一个支持 Workflows 的模型上运行 Claude Code——**请使用 Claude Opus 4.7 / 4.8 或更新的版本**（Workflow 能力随 Opus 4.8 这一代落地；4.7 是建议的最低底线）。在更旧的模型上，编排能力不可用，apply 会回退到原生的串行流程。

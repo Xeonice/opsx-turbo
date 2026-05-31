@@ -2,6 +2,11 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · **日本語**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![OpenSpec](https://img.shields.io/badge/OpenSpec-spec--driven-blue)](https://github.com/Fission-AI/OpenSpec)
+[![Claude Code Workflows](https://img.shields.io/badge/Claude%20Code-Workflows-8A2BE2)](https://code.claude.com)
+[![Claude Opus](https://img.shields.io/badge/Claude%20Opus-4.7%20%2F%204.8%2B-orange.svg)](https://www.anthropic.com)
+
 マルチエージェントによる**並列かつ検証済み**の OpenSpec ワークフロー — 標準の `spec-driven` フローを Claude Code Workflows でターボ加速する、差し込み型の拡張機能です。**いかなる OpenSpec skill もフォークすることなく**実現します。
 
 > **これは何か:** Claude Code の **Workflow** 機能（動的なマルチエージェントのオーケストレーションエンジン）専用に作られたカスタマイズです。Workflows をサポートするモデル上で Claude Code を実行していることを前提としています。**Claude Opus 4.7 / 4.8 以降を使用してください**（Workflow 機能は Opus 4.8 世代で登場しました。4.7 が推奨される最低ラインです）。それより古いモデルではオーケストレーションが利用できず、apply は標準のシリアル（逐次）フローにフォールバックします。

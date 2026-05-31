@@ -2,6 +2,11 @@
 
 **English** · [中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![OpenSpec](https://img.shields.io/badge/OpenSpec-spec--driven-blue)](https://github.com/Fission-AI/OpenSpec)
+[![Claude Code Workflows](https://img.shields.io/badge/Claude%20Code-Workflows-8A2BE2)](https://code.claude.com)
+[![Claude Opus](https://img.shields.io/badge/Claude%20Opus-4.7%20%2F%204.8%2B-orange.svg)](https://www.anthropic.com)
+
 Multi-agent **parallel & verified** OpenSpec workflow — a drop-in enhancement that turbocharges the standard `spec-driven` flow with Claude Code Workflows, **without forking any OpenSpec skill**.
 
 > **What this is:** a customization built specifically for **Claude Code's Workflow** capability (the dynamic multi-agent orchestration engine). It assumes you run Claude Code on a model that supports Workflows — **use Claude Opus 4.7 / 4.8 or newer** (the Workflow capability landed with the Opus 4.8 generation; 4.7 is the minimum recommended floor). On older models the orchestration is unavailable and apply falls back to the stock serial flow.
