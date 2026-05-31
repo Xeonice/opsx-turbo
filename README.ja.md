@@ -166,6 +166,12 @@ git worktree remove --force <path> && git worktree prune && git branch -D worktr
 
 このパイプラインは、使い捨てのドキュメント変更に対してエンドツーエンドでドライランされました。`propose-deep`（8 エージェント、3 つのリサーチ経路、4 成果物）→ `apply-tracks`（分離された worktree 内の 2 つの track を main にマージ。正直な `success:true`）→ `verify`（11/11 要件を満たし、`pass:true`）。その過程で、いくつかの実際のバグが表面化し修正されました（誤った成功ゲート、古い台帳、スキップされた `design` 成果物、worktree のクリーンアップ）。
 
+## 🚩 コミュニティ
+
+**LinuxDo** コミュニティのご支援に感謝します！
+
+[![Community](https://img.shields.io/badge/Community-LINUXDO-blue?style=for-the-badge)](https://linux.do)
+
 ## ライセンス
 
 MIT

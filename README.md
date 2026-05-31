@@ -166,6 +166,12 @@ git worktree remove --force <path> && git worktree prune && git branch -D worktr
 
 This pipeline was dry-run end-to-end on a throwaway documentation change: `propose-deep` (8 agents, 3 research routes, 4 artifacts) → `apply-tracks` (two tracks in isolated worktrees merged to main; honest `success:true`) → `verify` (11/11 requirements met, `pass:true`). Several real bugs surfaced and were fixed in the process (false-success gate, stale ledger, skipped `design` artifact, worktree cleanup).
 
+## 🚩 Community
+
+Thanks to the **LinuxDo** community for the support!
+
+[![Community](https://img.shields.io/badge/Community-LINUXDO-blue?style=for-the-badge)](https://linux.do)
+
 ## License
 
 MIT

@@ -166,6 +166,12 @@ git worktree remove --force <path> && git worktree prune && git branch -D worktr
 
 这条流水线曾在一个用完即弃的文档类 change 上做过端到端的试运行（dry-run）：`propose-deep`（8 个 agent，3 条研究路线，4 份产物）→ `apply-tracks`（两个 track 在隔离的 worktree 中实现并合并到 main；诚实的 `success:true`）→ `verify`（11/11 条需求满足，`pass:true`）。期间浮现并修复了若干真实 bug（虚假成功关卡、过期账本、被跳过的 `design` 产物、worktree 清理）。
 
+## 🚩 友情链接
+
+感谢 **LinuxDo** 社区的支持！
+
+[![社区](https://img.shields.io/badge/社区-LINUXDO-blue?style=for-the-badge)](https://linux.do)
+
 ## License
 
 MIT
