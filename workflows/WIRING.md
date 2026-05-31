@@ -1,5 +1,7 @@
 # OpenSpec × Claude Code Workflows
 
+**English** · [中文](WIRING.zh-CN.md) · [日本語](WIRING.ja.md)
+
 This repo enhances the stock OpenSpec flow with multi-agent Workflow orchestration
 at three seams — **without forking any OpenSpec skill**. All behavior changes live
 in a project-local schema override; the three `.js` files here are the engines it calls.

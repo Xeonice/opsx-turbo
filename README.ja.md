@@ -58,7 +58,7 @@ openspec/schemas/spec-driven/schema.yaml            ← THIS repo's schema overr
 .claude/workflows/*.js                              ← THIS repo's orchestration engines
 ```
 
-**原則**: schema こそが公式に認められたカスタマイズの接合点（seam）です。OpenSpec skill は schema から `instruction` テキストを読み取って実行するだけです。したがって*振る舞い*を変えるとは*schema*を変えることであり、skill をフォークすることは決してありません。Workflow の `.js` ファイルは、instruction テキストが呼び出すエンジンです。配線（wiring）の全体については [`workflows/WIRING.md`](workflows/WIRING.md) を参照してください。
+**原則**: schema こそが公式に認められたカスタマイズの接合点（seam）です。OpenSpec skill は schema から `instruction` テキストを読み取って実行するだけです。したがって*振る舞い*を変えるとは*schema*を変えることであり、skill をフォークすることは決してありません。Workflow の `.js` ファイルは、instruction テキストが呼び出すエンジンです。配線（wiring）の全体については [`workflows/WIRING.ja.md`](workflows/WIRING.ja.md) を参照してください。
 
 > **境界（Boundary）:** これらの workflow は仕様（schema）の*実行者であり検証者*であって、決して*意思決定者*ではありません。成果物とコードの読み書きのみを行います。`openspec` CLI、schema エンジン、依存グラフは変更しません。`research-brief.md` と `verification-report.md` はサイドカー（side-car）ファイルであり、追跡される成果物ではありません — そのため成果物の依存グラフは変わらず、既存の変更も引き続き検証を通過します。
 

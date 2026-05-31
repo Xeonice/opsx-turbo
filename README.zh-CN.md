@@ -58,7 +58,7 @@ openspec/schemas/spec-driven/schema.yaml            ← THIS repo's schema overr
 .claude/workflows/*.js                              ← THIS repo's orchestration engines
 ```
 
-这条**原则**是：schema 才是受认可的定制衔接点。OpenSpec skills 只会从 schema 读取 `instruction` 文本并执行它——所以改变*行为*意味着改变 *schema*，而绝不是 fork 一个 skill。Workflow 的 `.js` 文件就是 instruction 文本所调用的引擎。完整的接线方式见 [`workflows/WIRING.md`](workflows/WIRING.md)。
+这条**原则**是：schema 才是受认可的定制衔接点。OpenSpec skills 只会从 schema 读取 `instruction` 文本并执行它——所以改变*行为*意味着改变 *schema*，而绝不是 fork 一个 skill。Workflow 的 `.js` 文件就是 instruction 文本所调用的引擎。完整的接线方式见 [`workflows/WIRING.zh-CN.md`](workflows/WIRING.zh-CN.md)。
 
 > **边界：** 这些 workflow 是 specs 的*执行者与验证者*，绝不是*决策者*。它们只读写产物和代码；`openspec` CLI、schema 引擎以及依赖图都不会被修改。`research-brief.md` 和 `verification-report.md` 是旁挂（side-car）文件，并非被追踪的产物——因此产物依赖图保持不变，已有的 change 仍然能通过校验。
 
