@@ -1,6 +1,10 @@
 # opsx-turbo
 
+**English** · [中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 Multi-agent **parallel & verified** OpenSpec workflow — a drop-in enhancement that turbocharges the standard `spec-driven` flow with Claude Code Workflows, **without forking any OpenSpec skill**.
+
+> **What this is:** a customization built specifically for **Claude Code's Workflow** capability (the dynamic multi-agent orchestration engine). It assumes you run Claude Code on a model that supports Workflows — **use Claude Opus 4.7 / 4.8 or newer** (the Workflow capability landed with the Opus 4.8 generation; 4.7 is the minimum recommended floor). On older models the orchestration is unavailable and apply falls back to the stock serial flow.
 
 It plugs into three seams of the OpenSpec lifecycle:
 
@@ -22,7 +26,15 @@ From the root of an existing OpenSpec project:
 curl -fsSL https://raw.githubusercontent.com/Xeonice/opsx-turbo/main/install.sh | bash
 ```
 
-That drops the schema override into `openspec/schemas/` and the engines into `.claude/workflows/`, then validates. No skill edits, no config changes. **Uninstall** = `rm -rf openspec/schemas/spec-driven .claude/workflows/opsx-*.js` (the built-in schema re-resolves automatically). Manual steps are in [Install](#install) below.
+That drops the schema override into `openspec/schemas/` and the engines into `.claude/workflows/`, then validates. No skill edits, no config changes. Manual steps are in [Install](#install) below.
+
+**Uninstall** — one line, reverses everything:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Xeonice/opsx-turbo/main/uninstall.sh | bash
+```
+
+(or just `rm -rf openspec/schemas/spec-driven .claude/workflows/opsx-*.js` — the built-in schema re-resolves automatically). The uninstaller only removes opsx-turbo's own files and leaves your generated artifacts untouched.
 
 ---
 
@@ -50,7 +62,8 @@ The **principle**: the schema is the sanctioned customization seam. OpenSpec ski
 ## Requirements
 
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) CLI (`npm i -g @fission-ai/openspec`), v1.2+.
-- [Claude Code](https://code.claude.com) with the **Workflow** capability — a **Max / Team / Enterprise** plan (Pro is not supported). Below the task threshold or when Workflow is unavailable, apply falls back to the stock serial flow, which is always correct.
+- [Claude Code](https://code.claude.com) with the **Workflow** capability — a **Max / Team / Enterprise** plan (Pro is not supported).
+- **Claude Opus 4.7 / 4.8 or newer.** The Workflow (dynamic multi-agent orchestration) capability this repo is built around requires the Opus 4.8 generation; 4.7 is the recommended minimum. On older models or when Workflow is unavailable, apply falls back to the stock serial flow, which is always correct.
 - `git` initialized in your repo **before** you start the Claude Code session (see the hard prerequisites below).
 
 ---
